@@ -16,11 +16,12 @@ export type BlogAuthor = {
 const authorProfiles: BlogAuthor[] = [
   {
     name: 'Josh Avant',
-    title: 'Core Maintainer',
+    title: 'Member of Technical Staff',
     org: 'OpenClaw Foundation',
-    handle: 'josh_avant',
+    handle: 'joshavant',
     links: [
-      { label: '@josh_avant', url: 'https://x.com/josh_avant' },
+      { label: '@joshavant', url: 'https://x.com/joshavant' },
+      { label: 'LinkedIn', url: 'https://www.linkedin.com/in/joshavant/' },
     ],
     avatar: '/avatars/x/josh_avant.jpg',
   },
